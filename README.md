@@ -395,7 +395,7 @@ Database Server
 
 ### Project Evidence
 
-![Web and Database Servers](screenshots/37-verifying-multi-server-environment.png)
+![Web and Database Servers](screenshots/37-aws-ec2-client-web-instance.png)
 
 ---
 
@@ -831,7 +831,7 @@ Later Projects
 Load Balancing + Automation
 ```
 
-I was gradually moving from:
+I am gradually moving from:
 
 ```text
 "How do I make this server work?"
