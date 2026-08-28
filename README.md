@@ -395,7 +395,7 @@ Database Server
 
 ### Project Evidence
 
-![Web and Database Servers](screenshots/15-web-and-database-instances-running.png)
+![Web and Database Servers](screenshots/37-verifying-multi-server-environment.png)
 
 ---
 
@@ -829,9 +829,6 @@ Multi-Server Web Solution + LVM
         ↓
 Later Projects
 Load Balancing + Automation
-        ↓
-Project 12
-Ansible Multi-Server Automation
 ```
 
 I was gradually moving from:
@@ -847,56 +844,6 @@ toward:
 ```
 
 That change in perspective has been one of the most important parts of my learning.
-
----
-
-# Repository Structure
-
-```text
-DevOps-Project-6-WordPress-Web-Solution-on-AWS/
-│
-├── README.md
-├── .gitignore
-│
-└── screenshots/
-    ├── 01-aws-web-server-ec2-instance.png
-    ├── 02-web-server-redhat-ssh-login.png
-    ├── 03-web-server-ebs-volumes-attached.png
-    ├── 04-web-server-block-devices-lsblk.png
-    ├── 05-web-server-mounted-filesystems.png
-    ├── 06-web-server-disk-partition-scan.png
-    ├── 07-lvm-physical-volumes-created.png
-    ├── 08-lvm-volume-group-created.png
-    ├── 09-lvm-volume-group-verification.png
-    ├── 10-lvm-logical-volumes-confirmed.png
-    ├── 11-ext4-filesystem-created.png
-    ├── 12-apps-logical-volume-formatted.png
-    ├── 13-apache-wordpress-permissions-configured.png
-    ├── 14-filesystem-uuid-blkid-verification.png
-    ├── 15-database-server-ec2-instance.png
-    ├── 16-web-and-database-instances-running.png
-    ├── 17-database-server-redhat-ssh-login.png
-    ├── 18-database-server-ebs-volumes-attached.png
-    ├── 19-database-disk-first-partition.png
-    ├── 20-database-disk-partitions-completed.png
-    ├── 21-database-lvm-configuration-completed.png
-    ├── 22-database-logical-volumes-mounted.png
-    ├── 23-mysql-server-installed.png
-    ├── 24-mysql-service-running.png
-    ├── 25-mysql-security-group-port-3306.png
-    ├── 26-wordpress-database-user-configured.png
-    ├── 27-php-and-wordpress-dependencies-installed.png
-    ├── 28-wordpress-download-dependencies-installed.png
-    ├── 29-wordpress-downloaded.png
-    ├── 30-web-server-to-mysql-connectivity-test.png
-    ├── 31-mysql-database-verification.png
-    ├── 32-filesystem-disk-usage-verification.png
-    ├── 33-var-directory-storage-verification.png
-    ├── 34-rsync-file-operation.png
-    ├── 35-deployment-error-troubleshooting.png
-    ├── 36-deployment-error-resolved.png
-    └── 37-rsync-recovery-validation.png
-```
 
 ---
 
