@@ -122,7 +122,7 @@ This project introduced me to a more structured infrastructure design where diff
 
 ### Project Evidence
 
-![AWS Web Server](screenshots/01-aws-web-server-ec2-instance.png)
+![AWS Web Server](screenshots/01-aws-servers-provisioning.png)
 
 ---
 
